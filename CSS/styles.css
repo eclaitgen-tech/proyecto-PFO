@@ -1,0 +1,370 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    padding-top: 80px;
+}
+
+/* Navbar simple */
+nav {
+    background-color: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    padding: 15px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Menú */
+.nav-links a {
+    margin-left: 30px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: #e67e22;
+}
+
+/* Hero - Imagen grande de fondo (solo esto importa) */
+.hero {
+    height: 100vh;
+    background-image: url('../pollo.jpg');     /* ← Ruta más común cuando CSS está en carpeta */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-top: 70px;
+    position: relative;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    color: white;
+    max-width: 800px;
+    padding: 0 20px;
+}
+
+.hero h1 {
+    font-size: 3.8rem;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+}
+
+.hero-button{
+    display: inline-block;
+    padding: 16px 45px;
+    font-size: 1.3rem;
+    background-color: #e67e22;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.hero-button:hover {
+    background-color: #d35400;
+}
+/* Tarjetas */
+
+.cards{
+    padding: 50px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card{
+    width: 250px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.card img{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card h3{
+    margin: 10px 0;
+}
+
+.card p{
+    margin: 10px 0;
+}
+
+.card button{
+    padding: 10px 20px;
+    background-color: #e67e22;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}.titulo-promociones{
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.titulo-promociones h2{
+    font-size: 40px;
+}
+
+.titulo-promociones p{
+    margin-top: 10px;
+}
+.formulario{
+    padding: 50px;
+    text-align: center;
+}
+
+.formulario form{
+    max-width: 500px;
+    margin: auto;
+}
+
+/* CONTACTO */
+
+.contacto{
+    background-color: #f5f5f5;
+    padding: 80px 20px;
+}
+
+.contacto-contenedor{
+    max-width: 700px;
+    margin: auto;
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.contacto h2{
+    text-align: center;
+    font-size: 35px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.contacto p{
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.contact-form textarea{
+    height: 120px;
+    resize: none;
+}
+
+.contact-form button{
+    width: 100%;
+    padding: 15px;
+    background-color: #e67e22;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.contact-form button:hover{
+    background-color: #d35400;
+}
+
+.footer{
+    background: #222;
+    color: white;
+    padding: 40px 20px;
+}
+
+.footer-container{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.footer-col{
+    min-width: 150px;
+    margin: 10px;
+}
+
+.footer-col h3{
+    margin-bottom: 15px;
+}
+
+.footer-col a{
+    display: block;
+    color: #bbb;
+    text-decoration: none;
+    margin-bottom: 8px;
+}
+
+.footer-col a:hover{
+    color: #e67e22;
+}
+
+.footer-bottom{
+    text-align: center;
+    margin-top: 30px;
+    border-top: 1px solid #444;
+    padding-top: 20px;
+    color: #aaa;
+}
+.dashboard{
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.dashboard h2{
+    margin-bottom: 40px;
+    font-size: 35px;
+}
+
+.dashboard-container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card-dashboard{
+    width: 200px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.card-dashboard h3{
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.card-dashboard p{
+    font-size: 22px;
+    font-weight: bold;
+    color: #e67e22;
+}
+.tabla {
+    padding: 40px;
+    text-align: center;
+}
+
+.tabla h2 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.tabla-estilo {
+    width: 80%;
+    margin: auto;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.tabla-estilo th {
+    background: #e67e22;
+    color: white;
+    padding: 12px;
+}
+
+.tabla-estilo td {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+.tabla-estilo tr:hover {
+    background: #f5f5f5;
+}
+.dashboard {
+    text-align: center;
+    padding: 40px;
+    background: #f8f8f8;
+}
+
+.dashboard-cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.dash-card {
+    background: white;
+    padding: 20px;
+    width: 150px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+.botones {
+    text-align: center;
+    padding: 40px;
+}
+
+.botones button {
+    padding: 10px 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 8px;
+    background: #e67e22;
+    color: white;
+    cursor: pointer;
+}
+
+.botones button:hover {
+    background: #d35400;
+}
